@@ -1,6 +1,6 @@
 module github.com/go-skynet/model-gallery
 
-go 1.21
+go 1.22
 
 require (
 	github.com/go-skynet/LocalAI v1.40.1-0.20231216172245-3d83128f169d
@@ -8,7 +8,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/dsnet/compress v0.0.2-0.20210315054119-f66993602bf5 // indirect
 	github.com/golang/snappy v0.0.2 // indirect
 	github.com/imdario/mergo v0.3.16 // indirect
